@@ -1,0 +1,283 @@
+/* ===========================
+   Trophy Business Website
+   Professional Pastel Theme
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#F0EEEA;
+    color:#333;
+}
+
+/* Container */
+
+.container{
+    width:100%;
+    max-width:500px;
+    margin:auto;
+    padding:20px;
+}
+
+/* Profile Card */
+
+.profile{
+    background:#D2E0D3;
+    border-radius:25px;
+    padding:30px 20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    animation:fadeUp 1s;
+}
+
+/* Logo */
+
+.logo{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #97B3AE;
+    background:white;
+    padding:6px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+}
+
+/* Business Name */
+
+h1{
+    margin-top:18px;
+    color:#3A3A3A;
+    font-size:30px;
+    font-weight:700;
+}
+
+/* Bio */
+
+.bio{
+    margin-top:12px;
+    color:#555;
+    font-size:15px;
+    line-height:26px;
+}
+
+/* Social Buttons */
+
+.social{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:25px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    text-decoration:none;
+    background:#F2C3B9;
+    color:#333;
+    padding:13px 22px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.35s;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.btn:hover{
+    background:#97B3AE;
+    color:white;
+    transform:translateY(-3px);
+}
+
+/* Heading */
+
+h2{
+    margin:35px 0 18px;
+    text-align:center;
+    color:#3A3A3A;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:18px;
+    transition:.4s;
+    box-shadow:0 6px 18px rgba(0,0,0,.10);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* More Button */
+
+.more{
+    display:block;
+    width:220px;
+    margin:35px auto;
+    text-align:center;
+    text-decoration:none;
+    background:#97B3AE;
+    color:white;
+    padding:15px;
+    border-radius:40px;
+    font-weight:600;
+    transition:.35s;
+}
+
+.more:hover{
+    background:#F2C3B9;
+    color:#333;
+}
+
+/* Footer */
+
+footer{
+    margin-top:40px;
+    background:#D6CBBF;
+    padding:25px;
+    border-radius:25px 25px 0 0;
+    text-align:center;
+}
+
+footer h3{
+    margin-bottom:15px;
+    color:#333;
+}
+
+footer p{
+    margin:10px 0;
+    color:#555;
+    font-size:15px;
+}
+
+footer i{
+    color:#97B3AE;
+    margin-right:8px;
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:480px){
+
+.logo{
+    width:110px;
+    height:110px;
+}
+
+h1{
+    font-size:25px;
+}
+
+.bio{
+    font-size:14px;
+}
+
+.btn{
+    width:100%;
+}
+
+.more{
+    width:100%;
+}
+
+}
+/* JavaScript Animation */
+
+body{
+    opacity:0;
+    transition:0.8s;
+}
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Ripple Effect */
+
+.btn,
+.more{
+    position:relative;
+    overflow:hidden;
+}
+
+.ripple{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.5);
+    transform:scale(0);
+    animation:ripple .6s linear;
+}
+
+@keyframes ripple{
+
+to{
+transform:scale(4);
+opacity:0;
+}
+
+}
+
+/* Scroll To Top */
+
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+width:50px;
+height:50px;
+border:none;
+border-radius:50%;
+background:#97B3AE;
+color:white;
+font-size:22px;
+cursor:pointer;
+display:none;
+box-shadow:0 6px 15px rgba(0,0,0,.2);
+transition:.3s;
+}
+
+#topBtn:hover{
+background:#F2C3B9;
+color:#333;
+}
